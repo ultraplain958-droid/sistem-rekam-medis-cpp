@@ -50,7 +50,7 @@ Data disimpan secara otomatis pada file `data_pasien.txt` dengan pemisah karakte
 Pastikan kompiler C++ (`g++`) sudah terpasang, lalu jalankan perintah berikut di terminal:
 
 ```bash
-g++ "Project PRG3.cpp" -o rekam_medis
+g++ "ProjectPRG3.cpp" -o rekam_medis
 ```
 
 ### 2. Eksekusi
