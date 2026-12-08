@@ -13,8 +13,8 @@ Proyek aplikasi konsol berbasis C++ untuk mengelola data rekam medis pasien seca
 | 5 | Raditya Pranawa Faigan | 26/585001/PA/24568 |
 | 6 | Reiner Satrio Adi Saputro | 26/580904/PA/24348 |
 
-- **Mata Kuliah / Kelas:** [Pemrograman PRG3]
-- **Dosen Pengampu:** [Dr. Lukman Heryawan, S.T., M.T]
+- **Mata Kuliah / Kelas:** Pemrograman PRG3
+- **Dosen Pengampu:** Dr. Lukman Heryawan, S.T., M.T
 
 ## Konsep & Struktur Data yang Diterapkan
 - **Struct (`Pasien`):** Menyimpan 5 atribut pasien (`noRM`, `nama`, `umur`, `jenisKelamin`, `diagnosis`).
